@@ -31,7 +31,12 @@ Once, installed as mentioned in the blog, path to the *rebar3* binary is require
 
 ```bash
 # Shell
-$ set PATH $PATH $HOME/.cache/rebar3/bin
+# Open file named config.fish with following command
+$ cd ~/.config/fish
+$ emacs config.fish
+# Enter followng line in the file and then save it.
+set -gx PATH $HOME/.cache/rebar3/bin $PATH
+# restart terminal
 ```
 
 #### Creating a new application library with **rebar3**, and push it on **github**
