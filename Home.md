@@ -70,6 +70,7 @@ $ git push -u origin master
 4.1 As part of the instruction, I was required to create a user and provide OAuth 
 4.2 Also, I was required to create a file named .travisci.yaml, in the root folder of the project.
 5. Ultimately, an [account page] (https://travis-ci.org/profile/yams-mqtt) is created.
+
 ### (Buzzwords) To be stuffed in the Dev Env...
 1. Dialyzer
 2. Typer
