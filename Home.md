@@ -62,7 +62,7 @@ $ git remote add origin https://github.com/KuldeepSinh/yams_mqtt_lib.git
 $ git push -u origin master
 ```
 
-### [Travis CI] (https://travis-ci.org/) - How to set it!
+### [Travis CI] (https://travis-ci.org/) - How to set it with the GitHub!
 1. Select Repository
 2. Go to Settings
 3. Select Workhook and Services
@@ -70,6 +70,7 @@ $ git push -u origin master
     - As part of the instruction, I was required to create a user and provide OAuth 
     - Also, I was required to create a file named .travisci.yaml, in the root folder of the project.
 5. Ultimately, an [account page] (https://travis-ci.org/profile/yams-mqtt) is created.
+6. Follow [Embedding Status Images] (https://docs.travis-ci.com/user/status-images/) to embed TravisCI status image on your README.md of the project.
 
 ### (Buzzwords) To be stuffed in the Dev Env...
 1. Dialyzer
