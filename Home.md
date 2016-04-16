@@ -67,10 +67,8 @@ $ git push -u origin master
 2. Go to Settings
 3. Select Workhook and Services
 4. Select TravisCI and follow the instructions.
-
-4.1 As part of the instruction, I was required to create a user and provide OAuth 
-4.2 Also, I was required to create a file named .travisci.yaml, in the root folder of the project.
-
+    4.1 As part of the instruction, I was required to create a user and provide OAuth 
+    4.2 Also, I was required to create a file named .travisci.yaml, in the root folder of the project.
 5. Ultimately, an [account page] (https://travis-ci.org/profile/yams-mqtt) is created.
 
 ### (Buzzwords) To be stuffed in the Dev Env...
