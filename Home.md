@@ -62,6 +62,8 @@ $ git remote add origin https://github.com/KuldeepSinh/yams_mqtt_lib.git
 $ git push -u origin master
 ```
 
+### [Travis CI] (https://travis-ci.org/)
+
 ### (Buzzwords) To be stuffed in the Dev Env...
 1. Dialyzer
 2. Typer
