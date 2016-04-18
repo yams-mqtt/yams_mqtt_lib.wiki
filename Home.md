@@ -57,6 +57,7 @@ $ cd yams_mqtt_lib
 $ git init
 ```
 #### Pushing new repository to **github**
+***TODO* Write about adopted git workflow. This [Link] (https://git-scm.com/book/en/v1/Distributed-Git-Distributed-Workflows#Integration-Manager-Workflow) will be a good starting point, as I am following almost same workflow.
 
 First, go to your **github** account and create a new repository. I have named it **yams_mqtt_lib**. Once created, follow steps mentioned below. change to the main directory of the **git** repository on your local machine, and 
 ```bash
