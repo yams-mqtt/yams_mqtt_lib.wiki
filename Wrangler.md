@@ -18,8 +18,8 @@ $ sudo make install
 # notice the elisp installation path in the install log on the shell.
 ####* Installing Emacs Lisp Library
 ####install -m 775 -d /usr/local/lib/erlang/lib/wrangler-1.2.0/elisp
-'''
-5. Once, you know the path of the elisp file add following lines in .emacs
+```
+Once, you know the path of the elisp file add following lines in .emacs
 ```emacs
  ;; mention elisp for wrangler
 (add-to-list 'load-path
