@@ -1,6 +1,6 @@
 ## How to install Wrangler
 
-1. Go to Wrangler repository on GitHub
+1. Go to [Wrangler repository on GitHub.] (https://github.com/RefactoringTools/wrangler)
 2. Download it as Zip on your local machine.
 3. Extract it. For example, it is extracted in a directory named _wrangler-master_ in your home directory.
 4. Follow as stated below.
@@ -26,3 +26,6 @@ Once, you know the path of the elisp file add following lines in .emacs
           "/usr/local/lib/erlang/lib/wrangler-1.2.0/elisp")
 	(require 'wrangler)
 ```
+
+Next, Wrangler requires an .erlang.cookie file in your $HOME directory, please create one if it does not exist. An easy way of doing this is to start Erlang once in distributed mode: e.g., `erl -sname foo', which will generate a random string. Check if .erlang.cookie file is available in your home directory, with a valid atom. If not, create a one with valid atom.
+
