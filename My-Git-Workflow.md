@@ -27,7 +27,8 @@ $ git checkout master
 
 # Create a new branch named 'develop', this will be a permanent branch.
 # To note further...
-# Only 'develop' branch will be used to 'push' changes from the local machine to _origin/develop_ branch.
+# Only 'develop' branch will be used to
+# 'push' changes from the local machine to 'origin/develop' branch.
 # Direct coding on the 'develop' branch would be avoided, unless it necessitates. 
 $ git checkout -b develop
 
@@ -47,7 +48,7 @@ $ git checkout 'develop' branch
 $ git merge 'feature/foo'
 
 # Push changes to _origin/develop_ branch
-# Note : Make sure that NO changes are pushed to the _origin/master_
+# Note : Make sure that NO changes are pushed to the 'origin/master'
 $ git push origin develop
 # Review changes and check if related Travis CI build is successful.
 
@@ -63,7 +64,7 @@ $ git merge upstream/master
 # Sync changes to _origin_
 $ git push origin master
 
-# Once changes are incorporated in _origin/master_,
+# Once changes are incorporated in 'origin/master',
 # delete the feature branch
 $ git checkout develop
 $ git merge master
