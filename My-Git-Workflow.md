@@ -42,12 +42,22 @@ $ git add .
 $ git commit -m "Foo feature added."
 
 # Once all changes are made, its time to merge related changes to 'develop' branch.
-# Checkout 'develop' branch
-$ git checkout 'develop' branch
-# Merge changes from 'feature/foo' branch
-$ git merge 'feature/foo'
+## Make sure master has the latest from upstream.
+### Checkout 'master'
+$ git checkout master
+### Fetch the latest from 'upstream'.
+$ git fetch upstream master
+### Merge the latest got from the 'upstream'.
+$ git merge upstream/master
+## Merge changes to 'develop', first from 'master' followed by 'feature/foo' .
+### Checkout 'develop' branch
+$ git checkout develop
+### Merge changes from the 'master'.
+$ git merge master
+### Merge changes from 'feature/foo' branch
+$ git merge feature/foo
 
-# Push changes to _origin/develop_ branch
+# Push changes to 'origin/develop' branch
 # Note : Make sure that NO changes are pushed to the 'origin/master'
 $ git push origin develop
 # Review changes and check if related Travis CI build is successful.
