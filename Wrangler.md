@@ -2,7 +2,7 @@
 
 1. Go to [Wrangler repository on GitHub.] (https://github.com/RefactoringTools/wrangler)
 2. Download it as Zip on your local machine.
-3. Extract it. For example, it is extracted in a directory named _wrangler-master_ in your home directory.
+3. Extract it. Let's assume that it is extracted in a directory named _wrangler-master_ in your home directory.
 4. Follow as stated below.
 
 ```bash
