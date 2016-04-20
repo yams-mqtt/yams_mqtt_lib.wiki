@@ -37,11 +37,13 @@ $ emacs config.fish
 ```
 
 ```emacs
-# emacs
-#Enter followng line in the file and then save it.
-set -gx PATH $HOME/.cache/rebar3/bin $PATH
-# Save file
-Cc + Cs
+  ;;emacs
+  ;;Enter followng line in the file and then save it.
+  set -gx PATH $HOME/.cache/rebar3/bin $PATH
+  ;;Save file
+  Cc + Cs
+```
+```bash
 # restart terminal.
 ```
 
