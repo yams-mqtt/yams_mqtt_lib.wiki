@@ -56,8 +56,8 @@ $ cd yams_mqtt_lib
 # Create/Initialize git repository
 $ git init
 ```
-#### Pushing new repository to **github**
-Please refer this page, which shows how I have setup my git workflow.
+#### My Git Workflow
+Please refer [this page] (https://github.com/yams-mqtt/yams_mqtt_lib/wiki/My-Git-Workflow), which shows how I have setup my git workflow.
 
 ### [Travis CI] (https://travis-ci.org/) - How to set it with the GitHub!
 1. Select Repository
