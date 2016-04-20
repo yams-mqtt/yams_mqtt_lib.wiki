@@ -57,22 +57,7 @@ $ cd yams_mqtt_lib
 $ git init
 ```
 #### Pushing new repository to **github**
-> **TODO** Write about adopted git workflow. This [Link] (https://git-scm.com/book/en/v1/Distributed-Git-Distributed-Workflows#Integration-Manager-Workflow) will be a good starting point, as I am following almost same workflow.
-
-First, go to your **github** account and create a new repository. I have named it **yams_mqtt_lib**. Once created, follow steps mentioned below. change to the main directory of the **git** repository on your local machine, and 
-```bash
-# Shell
-# Change directory to where your git repository is located.
-$ cd yams_mqtt_lib 
-# add untracked changes
-$ git add .
-# commit changes
-$ git commit -m  "Created yams_mqtt_lib as a core lib to implement MQTT 3.1.1 specs."
-# add new remote named origin located at the specified URL
-$ git remote add origin https://github.com/KuldeepSinh/yams_mqtt_lib.git
-# push your changes to remote (origin) from your local branch (master)
-$ git push -u origin master
-```
+Please refer this page, which shows how I have setup my git workflow.
 
 ### [Travis CI] (https://travis-ci.org/) - How to set it with the GitHub!
 1. Select Repository
