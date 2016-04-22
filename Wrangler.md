@@ -2,9 +2,9 @@
 
 #### Step# 1 : Installation
 1. Go to [Wrangler repository on GitHub.] (https://github.com/RefactoringTools/wrangler)
-2. Download it as Zip on your local machine.
-3. Extract it. Let's assume that it is extracted in a directory named _wrangler-master_ in your home directory.
-4. Follow as stated below.
+1. Download it as Zip on your local machine.
+1. Extract it. Let's assume that it is extracted in a directory named _wrangler-master_ in your home directory.
+1. Follow as stated below.
 
 ```bash
 # Change directory to the extracted folder
@@ -58,8 +58,8 @@ Next, Wrangler requires an .erlang.cookie file in your $HOME directory, please c
 
 #### Step#3 : Start Wrangler in Emacs
 1. Open Erlang source code in emacs.
-2. Press Cc Cr, in order to start Wrangler. (Wrangler application will be started.)
-3. If Wrangler menu does not get added in the main menu bar of Emacs, execute following command : Mx wrangler-menu-init
+1. Press Cc Cr, in order to start Wrangler. (Wrangler application will be started.)
+1. If Wrangler menu does not get added in the main menu bar of Emacs, execute following command : Mx wrangler-menu-init
 
 #### Step#4 : Customization
 Before you start refactoring, you are required to customize Wrangler, in order to configure paths to the source directory. This you can do as follows.
