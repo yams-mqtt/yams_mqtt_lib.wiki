@@ -54,6 +54,6 @@ Next, Wrangler requires an .erlang.cookie file in your $HOME directory, please c
 2. Press Cc Cr, in order to start Wrangler. (Wrangler application will be started.)
 3. If Wrangler menu does not get added in the main menu bar of Emacs, execute following command : Mx wrangler-menu-init
 4. Before you start refactoring, you are required to customize Wrangler, in order to configure paths to the source directory. This you can do as follows.
-4.1 Open Wrangler menu
-4.2 Select Customize Wrangler menu item
-4.3 Configure Wrangler Search paths, by inserting paths to your source directories.
+** Open Wrangler menu
+** Select Customize Wrangler menu item
+** Configure Wrangler Search paths, by inserting paths to your source directories.
