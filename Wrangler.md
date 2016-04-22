@@ -1,5 +1,6 @@
 ## How to install Wrangler
 
+#### Step# 1 : Installation
 1. Go to [Wrangler repository on GitHub.] (https://github.com/RefactoringTools/wrangler)
 2. Download it as Zip on your local machine.
 3. Extract it. Let's assume that it is extracted in a directory named _wrangler-master_ in your home directory.
@@ -20,6 +21,7 @@ $ sudo make install
 ####install -m 775 -d /usr/local/lib/erlang/lib/wrangler-1.2.0/elisp
 ```
 
+#### Step#2 Configuration
 Once, you know the path of the elisp file add following lines in .emacs
 ```emacs
  ;; mention elisp for wrangler
@@ -54,11 +56,13 @@ code:add_path("/usr/local/lib/erlang/lib/wrangler-1.2.0/ebin").
 ```
 Next, Wrangler requires an .erlang.cookie file in your $HOME directory, please create one if it does not exist. An easy way of doing this is to start Erlang once in distributed mode: e.g., `erl -sname foo. 
 
-#### How to start Wrangler in Emacs
+#### Step#3 : Start Wrangler in Emacs
 1. Open Erlang source code in emacs.
 2. Press Cc Cr, in order to start Wrangler. (Wrangler application will be started.)
 3. If Wrangler menu does not get added in the main menu bar of Emacs, execute following command : Mx wrangler-menu-init
-4. Before you start refactoring, you are required to customize Wrangler, in order to configure paths to the source directory. This you can do as follows.
+
+#### Step#4 : Customization
+Before you start refactoring, you are required to customize Wrangler, in order to configure paths to the source directory. This you can do as follows.
     * Open Wrangler menu   
     * Select Customize Wrangler menu item
     * Configure Wrangler Search paths, by inserting paths to your source directories.
