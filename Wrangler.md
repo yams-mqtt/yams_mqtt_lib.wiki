@@ -63,6 +63,7 @@ Next, Wrangler requires an .erlang.cookie file in your $HOME directory, please c
 
 #### Step#4 : Customization
 Before you start refactoring, you are required to customize Wrangler, in order to configure paths to the source directory. This you can do as follows.
-    * Open Wrangler menu   
-    * Select Customize Wrangler menu item
-    * Configure Wrangler Search paths, by inserting paths to your source directories.
+
+1. Open Wrangler menu   
+1. Select Customize Wrangler menu item
+1. Configure Wrangler Search paths, by inserting paths to your source directories.
