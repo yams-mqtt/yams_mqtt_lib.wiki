@@ -42,9 +42,18 @@ To start Wrangler, from Emacs, the command is - Cc Cr. From a very high level vi
 ```bash
 # Create .erlang file in your home direcotry
 $ emacs ~/.erlang
-# Enter following Erlang Expression, which points to the path where Wrangler application can be found.
+# Enter following Erlang Expression, which points to the path,
+# where Wrangler application can be found.
 code:add_path("/usr/local/lib/erlang/lib/wrangler-1.2.0/ebin").
 # Save file.
 ```
-Next, Wrangler requires an .erlang.cookie file in your $HOME directory, please create one if it does not exist. An easy way of doing this is to start Erlang once in distributed mode: e.g., `erl -sname foo', which will generate a random string. Check if .erlang.cookie file is available in your home directory, with a valid atom. If not, create a one with valid atom.
+Next, Wrangler requires an .erlang.cookie file in your $HOME directory, please create one if it does not exist. An easy way of doing this is to start Erlang once in distributed mode: e.g., `erl -sname foo', which will generate a random string. 
 
+#### How to start Wrangler in Emacs
+1. Open Erlang source code in emacs.
+2. Press Cc Cr, in order to start Wrangler. (Wrangler application will be started.)
+3. If Wrangler menu does not get added in the main menu bar of Emacs, execute following command : Mx wrangler-menu-init
+4. Before you start refactoring, you are required to customize Wrangler, in order to configure paths to the source directory. This you can do as follows.
+4.1 Open Wrangler menu
+4.2 Select Customize Wrangler menu item
+4.3 Configure Wrangler Search paths, by inserting paths to your source directories.
