@@ -19,6 +19,7 @@ $ sudo make install
 ####* Installing Emacs Lisp Library
 ####install -m 775 -d /usr/local/lib/erlang/lib/wrangler-1.2.0/elisp
 ```
+
 Once, you know the path of the elisp file add following lines in .emacs
 ```emacs
  ;; mention elisp for wrangler
@@ -26,6 +27,7 @@ Once, you know the path of the elisp file add following lines in .emacs
           "/usr/local/lib/erlang/lib/wrangler-1.2.0/elisp")
 	(require 'wrangler)
 ```
+
 Before we proceed to further configuration, required for Wrangler, let's note that Wrangler, basically is an Erlang application, which you can start from an Erlang Shell as follows.
 
 ```erlang
@@ -38,7 +40,10 @@ ok
 3>application:stop(wrangler).
 ok
 ```
-To start Wrangler, from Emacs, the command is - Cc Cr. From a very high level view, what happens behind the scene, when we press Cc Cr in Emacs, is after some initial setups, Erlang Shell is started which in turn starts Wrangler application. But here is a little catch, in order to start Wrangler, the Erlang Shell requires to know the location of the compiled Wrangler application, which I have configures with the help of a .erlang file. The .erlang file, generally lives in the home directory of the user. It a collection of valid Erlang expressions and is used for environment setup, before the Erlang Shell starts. Its sort of .emacs file, but for Erlang.
+To start Wrangler, from Emacs, the command is - Cc Cr. From a very high level view, what happens behind the scene, when we press Cc Cr in Emacs, is - after some initial setups, Erlang Shell is started, which in turn starts Wrangler application. But here is a little catch, in order to start Wrangler, the Erlang Shell requires to know the location of the compiled Wrangler application, which one can configure with the help of a .erlang file. 
+
+> The .erlang file, generally lives in the home directory of the user. It a collection of valid Erlang expressions and is used for environment setup, before the Erlang Shell/Application starts. Its sort of a .emacs file, but for Erlang.
+
 ```bash
 # Create .erlang file in your home direcotry
 $ emacs ~/.erlang
@@ -47,7 +52,7 @@ $ emacs ~/.erlang
 code:add_path("/usr/local/lib/erlang/lib/wrangler-1.2.0/ebin").
 # Save file.
 ```
-Next, Wrangler requires an .erlang.cookie file in your $HOME directory, please create one if it does not exist. An easy way of doing this is to start Erlang once in distributed mode: e.g., `erl -sname foo', which will generate a random string. 
+Next, Wrangler requires an .erlang.cookie file in your $HOME directory, please create one if it does not exist. An easy way of doing this is to start Erlang once in distributed mode: e.g., `erl -sname foo. 
 
 #### How to start Wrangler in Emacs
 1. Open Erlang source code in emacs.
