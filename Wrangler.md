@@ -28,7 +28,7 @@ Once, you know the path of the elisp file add following lines in .emacs
 	(require 'wrangler)
 ```
 
-Before we proceed to further configuration, required for Wrangler, let's note that Wrangler, basically is an Erlang application, which you can start from an Erlang Shell as follows.
+> Side Note : Before we proceed to further configuration, required for Wrangler, let's note that Wrangler, basically is an Erlang application, which you can start from an Erlang Shell as follows.
 
 ```erlang
 %% Change directory where Wrangler application is installed.
