@@ -27,7 +27,7 @@ $ sudo make install
 #### Step#2 Configuration
 Once, you know the path of the elisp file add following lines in .emacs.
 ```emacs
- ;; Emacs
+ ;; .emacs file
  ;; mention elisp for wrangler.
 (add-to-list 'load-path
           "/usr/local/lib/erlang/lib/wrangler-1.2.0/elisp")
@@ -37,6 +37,7 @@ Once, you know the path of the elisp file add following lines in .emacs.
 > Side Note : Before we proceed to further configuration, let's note that Wrangler, basically, is an Erlang application, which you can start and stop from Erlang Shell as follows.
 
 ```erlang
+%% Erlang Shell
 %% Change directory where Wrangler application is installed.
 1>cd("/usr/local/lib/erlang/lib/wrangler-1.2.0/ebin").
 /usr/local/lib/erlang/lib/wrangler-1.2.0/ebin
@@ -75,7 +76,7 @@ Mx wrangler-menu-init
 ```
 
 #### Step#4 : Customization
-Before you start refactoring, you are required to customize Wrangler, so that it knows the path to your erlang source directory. This you can do as follows.
+Before you start refactoring, you are required to customize Wrangler, so that it knows the path to your Erlang source directory. This you can do as follows.
 
 1. Open Wrangler menu.
 1. Select Customize Wrangler menu item.
