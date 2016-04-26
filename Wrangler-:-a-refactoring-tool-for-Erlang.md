@@ -8,13 +8,13 @@
 
 ```bash
 # Shell
-# Change directory to the extracted folder
+# Change directory to the extracted folder.
 $ git cd ~/wrangler-master
-# Configure
+# Configure.
 $ ./configure
-# Make
+# Make.
 $ make
-# Install
+# Install.
 $ sudo make install
 
 # Once, wrangler is successfully installed, 
@@ -25,10 +25,10 @@ $ sudo make install
 ```
 
 #### Step#2 Configuration
-Once, you know the path of the elisp file add following lines in .emacs
+Once, you know the path of the elisp file add following lines in .emacs.
 ```emacs
  ;; Emacs
- ;; mention elisp for wrangler
+ ;; mention elisp for wrangler.
 (add-to-list 'load-path
           "/usr/local/lib/erlang/lib/wrangler-1.2.0/elisp")
 	(require 'wrangler)
