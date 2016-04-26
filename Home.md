@@ -63,13 +63,27 @@ Please refer [this page] (https://github.com/yams-mqtt/yams_mqtt_lib/wiki/My-Git
 
 ### [Travis CI] (https://travis-ci.org/) - How to set it with the GitHub!
 1. Select Repository
-2. Go to Settings
-3. Select Workhook and Services
-4. Select TravisCI and follow the instructions.
+1. Go to Settings
+1. Select Workhook and Services
+1. Select TravisCI and follow the instructions.
     - As part of the instruction, I was required to create a user and provide OAuth 
     - Also, I was required to create a file named .travisci.yaml, in the root folder of the project.
-5. Ultimately, an [account page] (https://travis-ci.org/profile/yams-mqtt) is created.
-6. Follow [Embedding Status Images] (https://docs.travis-ci.com/user/status-images/) to embed TravisCI status image on your README.md of the project.
+1. Ultimately, an [account page] (https://travis-ci.org/profile/yams-mqtt) is created.
+1. Follow [Embedding Status Images] (https://docs.travis-ci.com/user/status-images/) to embed TravisCI status image on your README.md of the project.
+1. Following are the contents of .travis.yaml file. 
+
+```yaml
+language: erlang
+notifications:
+  email: yet.another.mqtt.server@gmail.com
+otp_release:
+  - 18.3
+script:
+  - rebar compile
+  - rebar skip_deps=true eunit
+  - dialyzer --build_plt --apps erts kernel stdlib mnesia
+  - dialyzer -r ebin/
+```
 
 ### (Buzzwords) To be stuffed in the Dev Env...
 1. Dialyzer
