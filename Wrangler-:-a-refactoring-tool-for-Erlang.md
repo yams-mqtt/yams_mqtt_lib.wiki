@@ -46,7 +46,7 @@ ok
 3>application:stop(wrangler).
 ok
 ```
-To start Wrangler, from Emacs, the command is - Cc Cr. From a very high level view, what happens behind the scene, when we press Cc Cr in Emacs, is - after some initial setups, Erlang Shell is started, which in turn starts Wrangler application. But here is a little catch, in order to start Wrangler, the Erlang Shell requires to know the location of the compiled Wrangler application, which one can configure with the help of a .erlang file. 
+To start Wrangler, from Emacs, the command is - Cc Cr. From a very high level view, what happens behind the scene, when we press Cc Cr in Emacs, is - after some initial setups, Erlang Shell is started, which in turn starts Wrangler application. But here is a little catch; in order to start Wrangler, the Erlang Shell requires to know the location of the compiled Wrangler application, which one can configure with the help of a .erlang file. 
 
 > Side Note : The .erlang file, generally lives in the home directory of the user. It is a collection of valid Erlang expressions and is used for environment setup, before the Erlang Shell/Application starts. It is sort of a .emacs file, but for Erlang.
 
