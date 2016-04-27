@@ -82,7 +82,7 @@ script:
   - rebar compile
   - rebar skip_deps=true eunit
   - dialyzer --build_plt --apps erts kernel stdlib mnesia
-  - dialyzer -r ebin/
+  - dialyzer -r src/ --src
 ```
 
 ### (Buzzwords) To be stuffed in the Dev Env...
