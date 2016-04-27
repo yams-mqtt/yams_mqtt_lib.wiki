@@ -1,4 +1,4 @@
-# [EDTS] (https://github.com/tjarvstrand/edts) : The Erlang Development Tool Suite
+### [EDTS] (https://github.com/tjarvstrand/edts) : The Erlang Development Tool Suite
 
 Installation of EDTS is straight forward. To note, I am using GNU Emacs 24.5.1. 
 
