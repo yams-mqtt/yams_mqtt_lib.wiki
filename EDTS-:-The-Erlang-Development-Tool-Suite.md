@@ -2,7 +2,7 @@
 
 Installation of EDTS is straight forward. To note, I am using GNU Emacs 24.5.1. 
 
-* Make sure MELPA package repository is available on your EMACS. Once available, we are going to install EDTS from the package repository. Adding package-repositories and installing packages is explained [here, in this youtube video on .emacs.]  (https://www.youtube.com/watch?v=Cf6tRBPbWKs) Please ensure, you add repository and install EDTS package as stated in the video.
+* Make sure [MELPA package repository] (https://melpa.org/) is available on your EMACS. Once available, we are going to install EDTS from the package repository. Adding package-repositories and installing packages is explained [here, in this youtube video on .emacs.]  (https://www.youtube.com/watch?v=Cf6tRBPbWKs) Please ensure, you add repository and install EDTS package as stated in the video.
 * Once, EDTS is installed, add following lines in your .emacs file, so that EDTS is available on start-up.
 ```emacs
 ;; .emacs file
