@@ -27,7 +27,13 @@ $ make
 # Shell
 $ emacs filename.erl
 ```
-* This issues is similar to the one described [here.] (https://github.com/tjarvstrand/edts/issues/200)
+* Inspecting logs in emacs, I got following errors.
+```
+;; Error displayed in one of the emacs-buffers.
+File mode specification error: (error "EDTS: Could not start main server")
+edts-api-ensure-server-started: EDTS: Could not start main server
+```
+* This issue is similar to the one described [here.] (https://github.com/tjarvstrand/edts/issues/200)
 * Instead of opening file from the command line, if we open file from within Emacs, the issue gets resolved. edts starts successfully and one can have auto-complete working as it was previously.
 
 ```bash
@@ -39,3 +45,10 @@ $ emacs -mm
 ;; emacs
 Cc Cf filename.erl
 ```
+
+* One more solution to this issue is, to start edts from its installed location, as follows.
+```bash
+# Shell
+$ ~/.emacs.d/elpa/edts-20150830.510/start
+# Once, application starts, open file in emacs
+$ emacs file.erl
