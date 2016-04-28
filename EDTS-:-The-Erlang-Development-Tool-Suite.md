@@ -32,7 +32,7 @@ $ emacs filename.erl
 
 ```bash
 # Shell
-$ emacs --
+$ emacs -mm
 ```
 
 ```emacs
