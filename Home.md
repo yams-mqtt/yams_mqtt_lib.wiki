@@ -87,17 +87,17 @@ script:
 
 ### (Buzzwords) To be stuffed in the Dev Env...
 1. Dialyzer
-2. Typer
-3. EUnit - Erlang Unit Testing
-4. Proper/Quick Check/Triq - for property based testing
-5. Tidier - for code refactoring (code compaction)
-6. Wrangler - for code refactoring
-7. Erlang Doc - for documentation
-8. EDTS - Erlang Development Tool Suite on emacs)
-9. Elvis - Erlang Style Reviewer
-10. Percept2 - Erlang Profiler
-11. Tsung/MZBench - load testing tool
-12. Cover
+1. Typer
+1. EUnit - Erlang Unit Testing
+1. Proper/Quick Check/Triq - for property based testing
+1. Wrangler - for code refactoring
+1. Erlang Doc - for documentation
+1. EDTS - Erlang Development Tool Suite on emacs)
+1. Elvis - Erlang Style Reviewer
+1. Percept2 - Erlang Profiler
+1. Tsung/MZBench - load testing tool
+1. Cover
+1. [CutEr] (https://www.youtube.com/watch?v=XVOV0KQAf-8&utm_source=dlvr.it&utm_medium=twitter)
 
 ## (Again, some buzzy) Frameworks/Libraries, I intend to use
 1. Ranch - Acceptor pool
