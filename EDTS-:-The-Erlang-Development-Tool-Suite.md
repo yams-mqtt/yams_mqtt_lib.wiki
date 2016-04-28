@@ -20,3 +20,21 @@ $ cd ~/.emacs.d/elpa/edts-<version>/
 $ make
 ```
 * Now, restart emacs and open an Erlang file. For me, it worked as expected. EDTS started successfully and I was able to see, pleasing, auto-suggest and auto-complete features of EDTS.
+
+#### Update
+* May be after some package updates (possibly - helm) in emacs, EDTS stopped starting when a files is opened using following command directly from the command line.
+```bash
+# Shell
+$ emacs filename.erl
+```
+* This issues is similar to the one described [here.] (https://github.com/tjarvstrand/edts/issues/200)
+* Instead of opening file from the command line, if we open file from within Emacs, the issue gets resolved. edts starts successfully and one can have auto-complete working as it was previously.
+
+```bash
+# Shell
+$ emacs --
+```
+
+```emacs
+Cc Cf filename.erl
+```
