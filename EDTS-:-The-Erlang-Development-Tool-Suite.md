@@ -36,5 +36,6 @@ $ emacs --
 ```
 
 ```emacs
+;; emacs
 Cc Cf filename.erl
 ```
