@@ -51,4 +51,4 @@ Cc Cf filename.erl
 # Shell
 $ ~/.emacs.d/elpa/edts-20150830.510/start
 # Once, application starts, open file in emacs
-$ emacs file.erl
+$ emacs filename.erl
