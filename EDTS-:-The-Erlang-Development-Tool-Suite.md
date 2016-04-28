@@ -46,7 +46,7 @@ $ emacs -mm
 Cc Cf filename.erl
 ```
 
-* One more solution to this issue is, to start edts from its installed location, as follows.
+* One more solution to this issue is, to start edts from its installed location, as follows in terminal. And then open .erl file in emacs.
 ```bash
 # Shell
 $ ~/.emacs.d/elpa/edts-20150830.510/start
