@@ -98,15 +98,16 @@ script:
 1. Tsung/MZBench - load testing tool
 1. Cover
 1. [CutEr] (https://www.youtube.com/watch?v=XVOV0KQAf-8&utm_source=dlvr.it&utm_medium=twitter)
+1. TravisCI
 
 ## (Again, some buzzy) Frameworks/Libraries, I intend to use
 1. Ranch - Acceptor pool
-2. Cowboy/WebMachine - HTTP/REST interface
-3. Riak Core - framework for developing distributed applications
-4. Riak Pipe - framework for Erlang process composition in parallel (kind of UNIX pipes) (built on top of Riak Core)
-5. Riak PG/GProc/Syn - Erlang process registry
-6. Plumtree - Epidemic Broadcast Trees
-7. Fuse/Circuit Breaker - circuit breaker
-8. Fuse LB - simple load balancer 
-9. JSX - Erlang JSON
-10. Lager - for logging
+1. Cowboy/WebMachine - HTTP/REST interface
+1. Riak Core - framework for developing distributed applications
+1. Riak Pipe - framework for Erlang process composition in parallel (kind of UNIX pipes) (built on top of Riak Core)
+1. Riak PG/GProc/Syn - Erlang process registry
+1. Plumtree - Epidemic Broadcast Trees
+1. Fuse/Circuit Breaker - circuit breaker
+1. Fuse LB - simple load balancer 
+1. JSX - Erlang JSON
+1. Lager - for logging
