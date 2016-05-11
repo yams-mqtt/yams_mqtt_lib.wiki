@@ -90,9 +90,7 @@ script:
 1. Typer
 1. EUnit - Erlang Unit Testing
 1. Proper/Quick Check/Triq - for property based testing
-1. Wrangler - for code refactoring
 1. Erlang Doc - for documentation
-1. EDTS - Erlang Development Tool Suite on emacs)
 1. Elvis - Erlang Style Reviewer
 1. Percept2 - Erlang Profiler
 1. Tsung/MZBench - load testing tool
