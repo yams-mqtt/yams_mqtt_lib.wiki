@@ -96,6 +96,7 @@ script:
 1. Tsung/MZBench - load testing tool
 1. Cover
 1. [CutEr] (https://www.youtube.com/watch?v=XVOV0KQAf-8&utm_source=dlvr.it&utm_medium=twitter)
+1. [Coding Standard] (https://github.com/inaka/erlang_guidelines/blob/master/README.md)
 
 ## (Again, some buzzy) Frameworks/Libraries, I intend to use
 1. Ranch - Acceptor pool
